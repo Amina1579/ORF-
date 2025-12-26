@@ -1,0 +1,1 @@
+•	ORF Selection & Reasoning: Using the NCBI ORF Finder, 8 Open Reading Frames were detected. ORF1 (5'3' Frame 1) was selected as the most likely coding region because it represents the longest continuous sequence (2006 bp) and aligns perfectly with known protein scarlet sequences.
